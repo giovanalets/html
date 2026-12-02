@@ -62,7 +62,7 @@ a:focus-visible {
   width: 100%;
   height: 100%;
   z-index: -1;
-  background-image: linear-gradient(to bottom, rgba(168, 50, 50, 0.1), #1e0606), url("./imagem/fundo-doce.svg");
+  background-image: linear-gradient(to bottom, rgba(168, 50, 50, 0.1), #1e0606), url("./imagem/fundo-doce.png");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: 50% 0;
